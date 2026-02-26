@@ -1,6 +1,6 @@
 import { Component, Input } from '@angular/core';
 import { DUMMY_USERS } from '../dummy-users';
-import { TaskComponent } from "./task/task.component";
+import { TaskComponent } from './task/task.component';
 import { NewTaskComponent } from './new-task/new-task.component';
 import { type NewTaskData } from './task/task.model';
 import { TaskService } from './task.service';
@@ -10,7 +10,7 @@ import { TaskService } from './task.service';
   standalone: true,
   imports: [TaskComponent, NewTaskComponent],
   templateUrl: './tasks.component.html',
-  styleUrl: './tasks.component.css'
+  styleUrl: './tasks.component.css',
 })
 export class TasksComponent {
   // @Input({ required: true }) name!: string;
@@ -21,8 +21,7 @@ export class TasksComponent {
 
   //private taskService: TaskService;
 
-  constructor(private taskService: TaskService) {
-  }
+  constructor(private taskService: TaskService) {}
 
   // tasks = [
   //   {
@@ -78,6 +77,5 @@ export class TasksComponent {
     //   dueDate: taskData.date,
     // });
     this.isAddingTask = false;
-
   }
 }

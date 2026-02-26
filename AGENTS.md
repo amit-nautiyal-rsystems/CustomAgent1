@@ -2,8 +2,6 @@
 
 This document provides coding standards and agent instructions for LLMs contributing to the CustomAgent1 project. All agents and LLMs must strictly adhere to these guidelines to ensure code quality, maintainability, and consistency across the codebase.
 
-
-
 For detailed guidelines on specific topics, refer to the modular documentation in the `/docs` directory. It is INCREDIBLY IMPORTANT to ALWAYS read the relevant individual instructions files within the `/docs` directory BEFORE generating ANY code. Failure to do so may result in code that does not meet project standards or requirements.
 
 - [UI Styling Standards](docs/ui-styling-standards.md)

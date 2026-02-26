@@ -1,9 +1,9 @@
 import { Component } from '@angular/core';
-import { HeaderComponent } from "./header/header.component";
+import { HeaderComponent } from './header/header.component';
 import { UserComponent } from './user/user.component';
 import { DUMMY_USERS } from './dummy-users';
-import { TasksComponent } from "./tasks/tasks.component";
-import { NgFor, NgIf } from "@angular/common";
+import { TasksComponent } from './tasks/tasks.component';
+import { NgFor, NgIf } from '@angular/common';
 
 @Component({
   selector: 'app-root',
@@ -13,7 +13,6 @@ import { NgFor, NgIf } from "@angular/common";
   styleUrl: './app.component.css',
 })
 export class AppComponent {
-
   users = DUMMY_USERS;
   selectedUserId?: string;
 
@@ -22,7 +21,7 @@ export class AppComponent {
   }
 
   onSelectUser(id: string) {
-    console.log("Selected User", id);
-    this.selectedUserId = id
+    console.log('Selected User', id);
+    this.selectedUserId = id;
   }
 }
